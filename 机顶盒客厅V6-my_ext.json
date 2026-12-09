@@ -314,7 +314,7 @@
       "name": "我的私用",
       "type": 0,
       "url": "http://v6.teddy2022.cf:1905/interface.m3u",
-      "playerType": 2,
+      "playerType": 1,
       "ua": "qqlive",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     }
