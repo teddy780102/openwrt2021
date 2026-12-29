@@ -18,6 +18,8 @@ rm -rf  feeds/luci/applications/luci-app-openclash
 #rm -rf  feeds/small8/luci-app-lucky
 #rm -rf  feeds/small8/lucky
 git clone  https://github.com/gdy666/luci-app-lucky.git package/lucky
-git clone -b master --single-branch --filter=blob:none https://github.com/vernesong/OpenClash.git package/openclash
+git -C package/lucky checkout 6a45642e369c70d8eb4ecb7aba092e2787d42dfb
+git clone -b master --single-branch https://github.com/vernesong/OpenClash.git package/openclash
+git -C package/openclash checkout e553e82e01c697aefbe1555261a503f425e00ccd
 #rm -rf feeds/packages/lang/golang
 #git clone https://github.com/sbwml/packages_lang_golang -b 22.x feeds/packages/lang/golang
